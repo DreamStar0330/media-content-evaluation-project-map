@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>新车媒体内容效果评估｜项目全景图</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --color-bg: #f5f7fb;
+      --color-surface: #ffffff;
+      --color-surface-soft: #f9fafc;
+      --color-text: #182230;
+      --color-text-muted: #667085;
+      --color-border: #e4e8ef;
+      --color-primary: #2f6fed;
+      --color-primary-soft: #edf3ff;
+      --color-success: #13795b;
+      --color-success-soft: #eaf8f2;
+      --color-warning: #a15c00;
+      --color-warning-soft: #fff4df;
+      --color-focus: #175cd3;
+      --shadow: 0 8px 28px rgb(24 34 48 / 0.08);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --color-bg: #111827;
+        --color-surface: #1f2937;
+        --color-surface-soft: #182231;
+        --color-text: #f9fafb;
+        --color-text-muted: #c5cedd;
+        --color-border: #435066;
+        --color-primary: #8ab4ff;
+        --color-primary-soft: #203b69;
+        --color-success: #72d7aa;
+        --color-success-soft: #173f35;
+        --color-warning: #f6c76d;
+        --color-warning-soft: #4f3509;
+        --color-focus: #a8c7ff;
+        --shadow: 0 10px 30px rgb(0 0 0 / 0.22);
+      }
+    }
+    * { box-sizing: border-box; }
+    html { background: var(--color-bg); }
+    body { margin: 0; color: var(--color-text); background: var(--color-bg); font-size: 16px; line-height: 1.6; }
+    a { color: var(--color-focus); }
+    a:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; border-radius: 6px; }
+    .skip-link { position: absolute; left: 16px; top: -80px; z-index: 10; padding: 10px 14px; background: var(--color-surface); }
+    .skip-link:focus { top: 12px; }
+    .page { width: min(1280px, calc(100% - 48px)); margin: 0 auto; padding: 48px 0 64px; }
+    .hero { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 24px; align-items: end; margin-bottom: 32px; }
+    .eyebrow { margin: 0 0 8px; color: var(--color-focus); font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+    h1 { margin: 0; max-width: 18ch; font-size: clamp(28px, 4vw, 34px); line-height: 1.22; letter-spacing: -0.025em; }
+    .scope { max-width: 72ch; margin: 12px 0 0; color: var(--color-text-muted); }
+    .freshness { margin: 0; padding: 10px 14px; border: 1px solid var(--color-border); border-radius: 10px; color: var(--color-text-muted); font-size: 14px; font-variant-numeric: tabular-nums; background: var(--color-surface); }
+    .overview { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.4fr); gap: 16px; margin-bottom: 20px; }
+    .panel { padding: 24px; border: 1px solid var(--color-border); border-radius: 14px; background: var(--color-surface); box-shadow: var(--shadow); }
+    .section-kicker { margin: 0 0 4px; color: var(--color-text-muted); font-size: 12px; font-weight: 700; letter-spacing: 0.1em; }
+    h2 { margin: 0; font-size: 22px; line-height: 1.35; }
+    .purpose-list { display: grid; gap: 12px; margin: 20px 0 0; padding: 0; list-style: none; }
+    .purpose-list li { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 10px; align-items: start; }
+    .purpose-list strong { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; color: var(--color-focus); background: var(--color-primary-soft); font-size: 12px; }
+    .flow { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; margin-top: 24px; }
+    .flow-node { position: relative; display: grid; place-items: center; min-height: 72px; padding: 12px; border: 1px solid var(--color-border); border-radius: 12px; text-align: center; font-weight: 700; background: var(--color-surface-soft); }
+    .flow-node:not(:last-child)::after { content: "→"; position: absolute; right: -19px; color: var(--color-primary); font-size: 18px; }
+    .principles { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+    .principle { padding: 6px 10px; border-radius: 8px; color: var(--color-focus); background: var(--color-primary-soft); font-size: 14px; font-weight: 600; }
+    .stage-stack { display: grid; gap: 16px; }
+    .stage { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 24px; padding: 24px; border: 1px solid var(--color-border); border-radius: 14px; background: var(--color-surface); }
+    .stage-head { padding-right: 24px; border-right: 1px solid var(--color-border); }
+    .stage-number { display: block; margin-bottom: 8px; color: var(--color-focus); font-size: 12px; font-weight: 700; letter-spacing: 0.12em; }
+    .stage-note { margin: 8px 0 0; color: var(--color-text-muted); font-size: 14px; }
+    .item-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .status-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .item { min-width: 0; padding: 16px; border: 1px solid var(--color-border); border-radius: 12px; background: var(--color-surface-soft); }
+    .item p { margin: 8px 0 0; font-size: 15px; font-weight: 600; line-height: 1.5; }
+    .item--completed { border-top: 3px solid var(--color-success); }
+    .item--current, .item--next { border-top: 3px solid var(--color-primary); }
+    .item--waiting { border-top: 3px solid var(--color-warning); }
+    .status { display: inline-flex; align-items: center; min-height: 24px; padding: 2px 8px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+    .status--completed { color: var(--color-success); background: var(--color-success-soft); }
+    .status--current, .status--next { color: var(--color-focus); background: var(--color-primary-soft); }
+    .status--waiting { color: var(--color-warning); background: var(--color-warning-soft); }
+    .boundaries { margin-top: 16px; padding: 24px; border: 1px solid var(--color-border); border-radius: 14px; background: var(--color-surface-soft); }
+    .boundary-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; margin-top: 16px; }
+    .boundary { margin: 0; padding: 4px 16px; border-left: 2px solid var(--color-border); font-size: 14px; font-weight: 600; }
+    .evidence { margin-top: 16px; padding-top: 20px; border-top: 1px solid var(--color-border); }
+    .evidence h2 { font-size: 18px; }
+    .evidence-links { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-top: 12px; }
+    .evidence-links a { display: flex; min-height: 44px; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 12px; border-radius: 8px; text-decoration: none; background: var(--color-primary-soft); font-size: 14px; font-weight: 600; }
+    .evidence-links a:hover { text-decoration: underline; }
+    footer { margin-top: 20px; color: var(--color-text-muted); font-size: 12px; }
+    @media (max-width: 900px) {
+      .overview { grid-template-columns: 1fr; }
+      .item-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .boundary-grid, .evidence-links { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 14px; }
+    }
+    @media (max-width: 680px) {
+      .page { width: min(100% - 30px, 1280px); padding: 28px 0 44px; }
+      .hero { grid-template-columns: 1fr; gap: 16px; align-items: start; }
+      .freshness { justify-self: start; }
+      .panel, .stage, .boundaries { padding: 18px; }
+      .flow { grid-template-columns: 1fr; gap: 20px; }
+      .flow-node { min-height: 56px; }
+      .flow-node:not(:last-child)::after { content: "↓"; right: auto; bottom: -21px; }
+      .stage { grid-template-columns: 1fr; gap: 18px; }
+      .stage-head { padding: 0 0 16px; border-right: 0; border-bottom: 1px solid var(--color-border); }
+      .item-grid, .status-grid, .boundary-grid, .evidence-links { grid-template-columns: 1fr; }
+      .boundary { padding: 8px 12px; }
+    }
+    @media print {
+      :root { color-scheme: light; }
+      body { background: #fff; }
+      .page { width: 100%; padding: 0; }
+      .panel, .stage { box-shadow: none; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主内容</a>
+  <main class="page" id="main">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Project overview</p>
+        <h1>新车媒体内容效果评估</h1>
+        <p class="scope">项目进度全景；第一阶段覆盖微博、抖音、B站、视频号</p>
+      </div>
+      <p class="freshness">更新于 2026-08-26 13:18 (Asia/Shanghai)</p>
+    </header>
+    <div class="overview">
+      <section class="panel" aria-labelledby="purpose-title">
+        <p class="section-kicker">为什么做</p>
+        <h2 id="purpose-title">项目目标</h2>
+        <ol class="purpose-list">
+          <li><strong>01</strong><span>以统一解禁活动为观察单位</span></li>
+          <li><strong>02</strong><span>追踪内容传播与媒体参与</span></li>
+          <li><strong>03</strong><span>长期观察媒体稳定性与权力变化</span></li>
+        </ol>
+      </section>
+      <section class="panel" aria-labelledby="structure-title">
+        <p class="section-kicker">怎么组织</p>
+        <h2 id="structure-title">研究骨架</h2>
+        <div class="flow" aria-label="项目实体关系">
+          <div class="flow-node">活动</div>
+          <div class="flow-node">内容</div>
+          <div class="flow-node">平台账号</div>
+          <div class="flow-node">媒体主体</div>
+        </div>
+        <div class="principles">
+          <span class="principle">T+7 / T+15 独立快照</span>
+          <span class="principle">平台分开统计，跨活动看稳定性</span>
+        </div>
+      </section>
+    </div>
+    <div class="stage-stack">
+      <section class="stage" aria-labelledby="built-title">
+        <div class="stage-head"><span class="stage-number">01 · FOUNDATION</span><h2 id="built-title">已建成</h2><p class="stage-note">可复用的数据、采集、治理与产品能力</p></div>
+        <div class="item-grid">
+          <article class="item item--completed">
+            <span class="status status--completed">已完成</span>
+            <p>完整底表导入与共享媒体库</p>
+          </article>
+          <article class="item item--completed">
+            <span class="status status--completed">已完成</span>
+            <p>四平台统一数据；三平台采集编排</p>
+          </article>
+          <article class="item item--completed">
+            <span class="status status--completed">已完成</span>
+            <p>候选发现、归属裁决与内容治理</p>
+          </article>
+          <article class="item item--completed">
+            <span class="status status--completed">已完成</span>
+            <p>多活动运行底座：N90 / 战舰700 / L03 / V800 / G9 / G9L</p>
+          </article>
+          <article class="item item--completed">
+            <span class="status status--completed">已完成</span>
+            <p>Dashboard、媒体库、活动库与详情页</p>
+          </article>
+          <article class="item item--completed">
+            <span class="status status--completed">已完成</span>
+            <p>移动端、无障碍、分析可视化与本地发布候选</p>
+          </article>
+          <article class="item item--completed">
+            <span class="status status--completed">已完成</span>
+            <p>归档同步刷新与过期检测</p>
+          </article>
+        </div>
+      </section>
+      <section class="stage" aria-labelledby="current-title">
+        <div class="stage-head"><span class="stage-number">02 · NOW</span><h2 id="current-title">当前状态</h2><p class="stage-note">最近验收基线与时间节点</p></div>
+        <div class="status-grid">
+          <article class="item item--completed">
+            <span class="status status--completed">已完成</span>
+            <p>Catalog 九家有效样本合同已接受</p>
+          </article>
+          <article class="item item--completed">
+            <span class="status status--completed">已完成</span>
+            <p>G9L T+15 已接受：同池 21、晚发现 37、微博目标 58</p>
+          </article>
+          <article class="item item--completed">
+            <span class="status status--completed">已完成</span>
+            <p>G9L authority 动态回归已接受；完整回归 601/601</p>
+          </article>
+          <article class="item item--current">
+            <span class="status status--current">进行中</span>
+            <p>G9L 活动媒体覆盖仍在建设</p>
+          </article>
+        </div>
+      </section>
+      <section class="stage" aria-labelledby="next-title">
+        <div class="stage-head"><span class="stage-number">03 · NEXT</span><h2 id="next-title">下一步</h2><p class="stage-note">按依赖顺序推进</p></div>
+        <div class="item-grid">
+          <article class="item item--next">
+            <span class="status status--next">下一步</span>
+            <p>盘点 G9L 内容池与共享媒体库，建立平台覆盖基线</p>
+          </article>
+          <article class="item item--next">
+            <span class="status status--next">下一步</span>
+            <p>定义微博扩搜、B站搜索、抖音撞库的任务合同与验收</p>
+          </article>
+        </div>
+      </section>
+    </div>
+    <section class="boundaries" aria-labelledby="boundaries-title">
+      <p class="section-kicker">全程适用</p>
+      <h2 id="boundaries-title">口径边界</h2>
+      <div class="boundary-grid"><p class="boundary">缺失保持缺失，不记 0、不估算</p>
+        <p class="boundary">不做跨平台价值换算</p>
+        <p class="boundary">不做口碑、销售或 ROI 归因</p>
+        <p class="boundary">媒体身份只用稳定 ID、已确认归属或人工确认</p></div>
+    </section>
+    <nav class="evidence" aria-labelledby="evidence-title">
+      <h2 id="evidence-title">证据入口</h2>
+      <div class="evidence-links">
+          <a href="project-snapshot.md">最新项目快照<span aria-hidden="true">→</span></a>
+          <a href="handoffs/g9l-media-coverage-expansion.md">G9L 媒体覆盖扩展交接<span aria-hidden="true">→</span></a>
+          <a href="reports/g9l-authority-regression-final-green-codex-audit-20260826.md">G9L authority 最终审计<span aria-hidden="true">→</span></a>
+          <a href="reports/catalog-nine-media-valid-sample-closure-codex-audit-20260825.md">Catalog 九家媒体终审<span aria-hidden="true">→</span></a>
+          <a href="handoffs/catalog-nine-media-valid-sample-closure-20260825.md">Catalog 九家媒体归档交接<span aria-hidden="true">→</span></a>
+          <a href="handoffs/project-panorama-map-and-archive-sync.md">全景图与归档同步交接<span aria-hidden="true">→</span></a>
+          <a href="decisions.md">项目决策<span aria-hidden="true">→</span></a>
+          <a href="archive-catalog.json">归档主题目录<span aria-hidden="true">→</span></a>
+      </div>
+    </nav>
+    <footer>本页由 docs/project-map.json 生成；验收、活动节点或归档结算后刷新。</footer>
+  </main>
+</body>
+</html>

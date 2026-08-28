@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "topics": [
+    {
+      "topic": "g9l-media-coverage-expansion",
+      "status": "active",
+      "date_start": "2026-08-26",
+      "date_end": "2026-08-26",
+      "archive_count": 1,
+      "handoff": "docs/handoffs/g9l-media-coverage-expansion.md",
+      "consolidated": "",
+      "open_items": true
+    },
+    {
+      "topic": "catalog-nine-media-valid-sample-closure-20260825",
+      "status": "active",
+      "date_start": "2026-08-25",
+      "date_end": "2026-08-25",
+      "archive_count": 1,
+      "handoff": "docs/handoffs/catalog-nine-media-valid-sample-closure-20260825.md",
+      "consolidated": "",
+      "open_items": true
+    },
+    {
+      "topic": "project-panorama-map-and-archive-sync",
+      "status": "active",
+      "date_start": "2026-08-25",
+      "date_end": "2026-08-25",
+      "archive_count": 1,
+      "handoff": "docs/handoffs/project-panorama-map-and-archive-sync.md",
+      "consolidated": "",
+      "open_items": false
+    },
+    {
+      "topic": "checkpoint-contract-closure-20260824",
+      "status": "active",
+      "date_start": "2026-08-24",
+      "date_end": "2026-08-25",
+      "archive_count": 2,
+      "handoff": "docs/handoffs/checkpoint-contract-closure-20260824.md",
+      "consolidated": "",
+      "open_items": true
+    },
+    {
+      "topic": "topic-activity-live-observation-final",
+      "status": "active",
+      "date_start": "2026-08-24",
+      "date_end": "2026-08-24",
+      "archive_count": 1,
+      "handoff": "docs/handoffs/topic-activity-live-observation-final.md",
+      "consolidated": "",
+      "open_items": true
+    },
+    {
+      "topic": "openclaw-codex-heartbeat-pull-loop",
+      "status": "active",
+      "date_start": "2026-08-14",
+      "date_end": "2026-08-14",
+      "archive_count": 1,
+      "handoff": "docs/handoffs/openclaw-codex-heartbeat-pull-loop.md",
+      "consolidated": "",
+      "open_items": true
+    },
+    {
+      "topic": "openclaw-codex-loop-recovery",
+      "status": "resolved",
+      "date_start": "2026-08-14",
+      "date_end": "2026-08-14",
+      "archive_count": 1,
+      "handoff": "docs/handoffs/openclaw-codex-loop-recovery.md",
+      "consolidated": "",
+      "open_items": false
+    },
+    {
+      "topic": "new-car-media-evaluation-governance-audit",
+      "status": "active",
+      "date_start": "2026-08-13",
+      "date_end": "2026-08-14",
+      "archive_count": 3,
+      "handoff": "docs/handoffs/new-car-media-evaluation-governance-audit.md",
+      "consolidated": "",
+      "open_items": true
+    },
+    {
+      "topic": "browser-comment-remediation-audit",
+      "status": "active",
+      "date_start": "2026-08-12",
+      "date_end": "2026-08-12",
+      "archive_count": 1,
+      "handoff": "docs/handoffs/browser-comment-remediation-audit.md",
+      "consolidated": "",
+      "open_items": true
+    },
+    {
+      "topic": "new-car-media-evaluation-collection-autopilot",
+      "status": "resolved",
+      "date_start": "2026-08-11",
+      "date_end": "2026-08-12",
+      "archive_count": 3,
+      "handoff": "docs/handoffs/new-car-media-evaluation-collection-autopilot.md",
+      "consolidated": "",
+      "open_items": false
+    },
+    {
+      "topic": "new-car-media-evaluation-ui-productization",
+      "status": "active",
+      "date_start": "2026-08-10",
+      "date_end": "2026-08-10",
+      "archive_count": 1,
+      "handoff": "docs/handoffs/new-car-media-evaluation-ui-productization.md",
+      "consolidated": "",
+      "open_items": true
+    },
+    {
+      "topic": "new-car-media-evaluation-xpeng-mona-l03-generic-discovery",
+      "status": "active",
+      "date_start": "2026-08-05",
+      "date_end": "2026-08-05",
+      "archive_count": 1,
+      "handoff": "docs/handoffs/new-car-media-evaluation-xpeng-mona-l03-generic-discovery.md",
+      "consolidated": "",
+      "open_items": true
+    },
+    {
+      "topic": "new-car-media-evaluation-galaxy-douyin-discovery",
+      "status": "active",
+      "date_start": "2026-08-05",
+      "date_end": "2026-08-05",
+      "archive_count": 1,
+      "handoff": "docs/handoffs/new-car-media-evaluation-galaxy-douyin-discovery.md",
+      "consolidated": "",
+      "open_items": true
+    },
+    {
+      "topic": "new-car-media-evaluation-galaxy-battleship-700",
+      "status": "resolved",
+      "date_start": "2026-08-05",
+      "date_end": "2026-08-05",
+      "archive_count": 1,
+      "handoff": "docs/handoffs/new-car-media-evaluation-galaxy-battleship-700.md",
+      "consolidated": "",
+      "open_items": false
+    },
+    {
+      "topic": "new-car-media-evaluation-local-panel-reliability",
+      "status": "resolved",
+      "date_start": "2026-08-04",
+      "date_end": "2026-08-04",
+      "archive_count": 1,
+      "handoff": "docs/handoffs/new-car-media-evaluation-local-panel-reliability.md",
+      "consolidated": "",
+      "open_items": false
+    },
+    {
+      "topic": "new-car-media-evaluation-uiux-performance-accessibility",
+      "status": "resolved",
+      "date_start": "2026-08-04",
+      "date_end": "2026-08-04",
+      "archive_count": 3,
+      "handoff": "docs/handoffs/new-car-media-evaluation-uiux-performance-accessibility.md",
+      "consolidated": "",
+      "open_items": false
+    },
+    {
+      "topic": "new-car-media-evaluation",
+      "status": "active",
+      "date_start": "2026-08-02",
+      "date_end": "2026-08-04",
+      "archive_count": 8,
+      "handoff": "docs/handoffs/new-car-media-evaluation.md",
+      "consolidated": "",
+      "open_items": true
+    },
+    {
+      "topic": "new-car-media-evaluation-full-import-20260803",
+      "status": "active",
+      "date_start": "2026-08-03",
+      "date_end": "2026-08-03",
+      "archive_count": 2,
+      "handoff": "docs/handoffs/new-car-media-evaluation-full-import-20260803.md",
+      "consolidated": "",
+      "open_items": true
+    },
+    {
+      "topic": "new-car-media-evaluation-site-audit",
+      "status": "active",
+      "date_start": "2026-08-03",
+      "date_end": "2026-08-04",
+      "archive_count": 2,
+      "handoff": "docs/handoffs/new-car-media-evaluation-media-power-map.md",
+      "consolidated": "",
+      "open_items": true
+    },
+    {
+      "topic": "new-car-media-evaluation-media-power-map",
+      "status": "active",
+      "date_start": "2026-08-04",
+      "date_end": "2026-08-04",
+      "archive_count": 1,
+      "handoff": "docs/handoffs/new-car-media-evaluation-media-power-map.md",
+      "consolidated": "",
+      "open_items": true
+    },
+    {
+      "topic": "new-car-media-evaluation-media-power-map-ui",
+      "status": "resolved",
+      "date_start": "2026-08-04",
+      "date_end": "2026-08-04",
+      "archive_count": 1,
+      "handoff": "",
+      "consolidated": "",
+      "open_items": false
+    }
+  ]
+}

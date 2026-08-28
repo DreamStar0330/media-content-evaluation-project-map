@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "title": "新车媒体内容效果评估",
+  "updated_at": "2026-08-26 13:18 (Asia/Shanghai)",
+  "scope": "项目进度全景；第一阶段覆盖微博、抖音、B站、视频号",
+  "archive_sync": {
+    "version": 2,
+    "updated_at": "2026-08-26T05:18:04Z",
+    "topic": "g9l-media-coverage-expansion",
+    "handoff": "docs/handoffs/g9l-media-coverage-expansion.md",
+    "level": "milestone",
+    "status": "active"
+  },
+  "root": {
+    "label": "新车媒体内容效果评估",
+    "children": [
+      {
+        "label": "项目目标",
+        "children": [
+          { "label": "以统一解禁活动为观察单位" },
+          { "label": "追踪内容传播与媒体参与" },
+          { "label": "长期观察媒体稳定性与权力变化" }
+        ]
+      },
+      {
+        "label": "研究骨架",
+        "children": [
+          { "label": "活动 ↔ 内容 ↔ 平台账号 ↔ 媒体主体" },
+          { "label": "T+7 / T+15 独立快照" },
+          { "label": "平台分开统计，跨活动看稳定性" }
+        ]
+      },
+      {
+        "label": "已建成",
+        "children": [
+          { "label": "完整底表导入与共享媒体库", "status": "completed" },
+          { "label": "四平台统一数据；三平台采集编排", "status": "completed" },
+          { "label": "候选发现、归属裁决与内容治理", "status": "completed" },
+          { "label": "多活动运行底座：N90 / 战舰700 / L03 / V800 / G9 / G9L", "status": "completed" },
+          { "label": "Dashboard、媒体库、活动库与详情页", "status": "completed" },
+          { "label": "移动端、无障碍、分析可视化与本地发布候选", "status": "completed" },
+          { "label": "归档同步刷新与过期检测", "status": "completed" }
+        ]
+      },
+      {
+        "label": "当前状态",
+        "children": [
+          { "label": "Catalog 九家有效样本合同已接受", "status": "completed" },
+          { "label": "G9L T+15 已接受：同池 21、晚发现 37、微博目标 58", "status": "completed" },
+          { "label": "G9L authority 动态回归已接受；完整回归 601/601", "status": "completed" },
+          { "label": "G9L 活动媒体覆盖仍在建设", "status": "current" }
+        ]
+      },
+      {
+        "label": "下一步",
+        "children": [
+          { "label": "盘点 G9L 内容池与共享媒体库，建立平台覆盖基线", "status": "next" },
+          { "label": "定义微博扩搜、B站搜索、抖音撞库的任务合同与验收", "status": "next" }
+        ]
+      },
+      {
+        "label": "口径边界",
+        "children": [
+          { "label": "缺失保持缺失，不记 0、不估算" },
+          { "label": "不做跨平台价值换算" },
+          { "label": "不做口碑、销售或 ROI 归因" },
+          { "label": "媒体身份只用稳定 ID、已确认归属或人工确认" }
+        ]
+      }
+    ]
+  },
+  "evidence": [
+    { "label": "最新项目快照", "path": "project-snapshot.md" },
+    { "label": "G9L 媒体覆盖扩展交接", "path": "handoffs/g9l-media-coverage-expansion.md" },
+    { "label": "G9L authority 最终审计", "path": "reports/g9l-authority-regression-final-green-codex-audit-20260826.md" },
+    { "label": "Catalog 九家媒体终审", "path": "reports/catalog-nine-media-valid-sample-closure-codex-audit-20260825.md" },
+    { "label": "Catalog 九家媒体归档交接", "path": "handoffs/catalog-nine-media-valid-sample-closure-20260825.md" },
+    { "label": "全景图与归档同步交接", "path": "handoffs/project-panorama-map-and-archive-sync.md" },
+    { "label": "项目决策", "path": "decisions.md" },
+    { "label": "归档主题目录", "path": "archive-catalog.json" }
+  ]
+}
